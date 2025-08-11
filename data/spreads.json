@@ -1,0 +1,6 @@
+[
+  { "key": "cardOfTheDay", "name": "Card of the Day", "positions": 1 },
+  { "key": "synergy", "name": "Synergy Spread", "positions": 3 },
+  { "key": "earthInBalance", "name": "Earth in Balance Spread", "positions": 4 },
+  { "key": "consciousChoice", "name": "Conscious Choice Spread", "positions": 3 }
+]

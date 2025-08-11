@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: visionary-path
+    env: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATABASE_URL
+        fromDatabase: visionary-path-db
+databases:
+  - name: visionary-path-db
+    plan: starter
